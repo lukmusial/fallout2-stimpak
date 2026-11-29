@@ -1,17 +1,9 @@
 # Changelog
 
-## Unreleased
-
-* Polish translation by Fallout Corner
-  ([@falloutcorner](https://x.com/falloutcorner) on X)
-  (`translations/polish/stimpak.msg` in the packages; see INSTALL.md for where
-  it goes in the game folder).
-* Perks: names too long for the list (as in translations) end in "..." instead
-  of running into the rank and past the list's edge.
-
 ## 1.1.0
 
-One package for the unmodded game and the Fallout 2 Restoration Project (RPU).
+One package for the unmodded game and the Fallout 2 Restoration Project (RPU),
+and a Polish translation.
 
 * Saved games from before RPU (or another mod with more global variables and
   party members) was installed load on the modded game, from STIMPAK and from
@@ -29,6 +21,12 @@ One package for the unmodded game and the Fallout 2 Restoration Project (RPU).
 * INSTALL.md: installing on RPU, and where RPU's installer moves your saves.
 * Location: the TRAVEL button sits inside the card, right-aligned, instead of
   on the card's lower edge where its label was cut off.
+* Polish translation by Fallout Corner
+  ([@falloutcorner](https://x.com/falloutcorner) on X)
+  (`translations/polish/stimpak.msg` in the packages; see INSTALL.md for where
+  it goes in the game folder).
+* Perks: names too long for the list (as in translations) end in "..." instead
+  of running into the rank and past the list's edge.
 
 ## 1.0.2
 
