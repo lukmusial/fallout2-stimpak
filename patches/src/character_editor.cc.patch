@@ -1,7 +1,7 @@
 Stimpak patch for src/character_editor.cc (engine commit c30f1efce64b).
 
 diff --git a/src/character_editor.cc b/src/character_editor.cc
-index b97f5f0a..c0d76738 100644
+index b97f5f0a..eef5ff30 100644
 --- a/src/character_editor.cc
 +++ b/src/character_editor.cc
 @@ -35,6 +35,7 @@
@@ -1710,7 +1710,7 @@ index b97f5f0a..c0d76738 100644
              295,
              170,
              640,
-@@ -7560,4 +7920,212 @@ static void customTownReputationFree()
+@@ -7560,4 +7920,214 @@ static void customTownReputationFree()
      gCustomTownReputationEntries.clear();
  }
  
@@ -1803,12 +1803,14 @@ index b97f5f0a..c0d76738 100644
 +            } else {
 +                color = rank != 0 ? COLOR_LIGHT_GREY : COLOR_GREEN;
 +            }
-+            fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X, options[index].name, PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
-+
 +            char rankText[16];
 +            int maxRank = perkGetMaxRank(perk);
 +            snprintf(rankText, sizeof(rankText), maxRank > 0 ? "%d/%d" : "%d", rank, maxRank);
 +            int width = fontGetStringWidth(rankText);
++
++            // Long names (translations) end in "..." clear of the rank.
++            std::string name = stimpakFitText(options[index].name, PERK_WINDOW_LIST_WIDTH - width - 6);
++            fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X, name.c_str(), PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
 +            fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X + PERK_WINDOW_LIST_WIDTH - width, rankText, PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
 +            y += lineHeight;
 +        }
