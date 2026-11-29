@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
 
 * Polish translation by Fallout Corner
   ([@falloutcorner](https://x.com/falloutcorner) on X)
