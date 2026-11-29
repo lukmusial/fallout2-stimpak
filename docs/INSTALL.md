@@ -15,6 +15,7 @@ Each package holds:
 | `ce.dat` (Windows, Linux) | CE's own data (inside the .app on macOS) |
 | `EXAMPLE_fallout2.cfg` | CE's example settings, for a first install |
 | `translations/english/stimpak.msg` | Stimpak's texts, for translators |
+| `translations/polish/stimpak.msg` | Polish texts (see [Polish](#polish)) |
 | `README.md`, `INSTALL.md`, `LICENSE.md` | documentation and license |
 
 If you already play with CE, keep a copy of your CE executable: Stimpak replaces
@@ -85,3 +86,12 @@ the game folder has no `fallout2.cfg` yet, CE creates one.
 
 Put your previous CE executable (or the original game's) back. Saved games made
 with Stimpak are ordinary saved games and keep working.
+
+## Polish
+
+For the Polish version of Fallout 2, copy `translations/polish/stimpak.msg` to
+`data/text/polish/game/stimpak.msg` in your game folder (make the folders if they
+are missing). Stimpak then shows its screens in Polish when the game's language
+is `polish` (`language=polish` in the `[system]` section of `fallout2.cfg`, as
+the Polish version sets it). The file is in Windows-1250, like the game's own
+Polish texts.

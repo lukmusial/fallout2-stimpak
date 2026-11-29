@@ -176,7 +176,11 @@ The English texts are built in. To translate Stimpak, copy
 `data/text/english/game/stimpak.msg` to `data/text/<language>/game/stimpak.msg`
 in your game folder (`<language>` is the game's language folder, for example
 `german`) and translate the texts in the last pair of braces of each line. Lines
-that are missing fall back to English.
+that are missing fall back to English. Keep the file in the encoding of the
+game's own texts in that language.
+
+Included: Polish (`data/text/polish/game/stimpak.msg`, Windows-1250; see
+[INSTALL.md](docs/INSTALL.md#polish)).
 
 ## Testing
 

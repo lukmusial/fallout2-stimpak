@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+* Polish translation (`translations/polish/stimpak.msg` in the packages; see
+  INSTALL.md for where it goes in the game folder).
+
 ## 1.1.0
 
 One package for the unmodded game and the Fallout 2 Restoration Project (RPU).

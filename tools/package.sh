@@ -30,7 +30,7 @@ DIST="$DIST_ROOT/$NAME"
 cmake --build "$BUILD_DIR" --config Release --target ce-dat-tool
 
 rm -rf "$DIST"
-mkdir -p "$DIST/translations/english"
+mkdir -p "$DIST/translations"
 
 find_tool() {
     for candidate in "$BUILD_DIR/$1" "$BUILD_DIR/Release/$1" "$BUILD_DIR/$1.exe" "$BUILD_DIR/Release/$1.exe"; do
@@ -65,7 +65,11 @@ cp "$STIMPAK_DIR/README.md" "$DIST/README.md"
 cp "$STIMPAK_DIR/docs/INSTALL.md" "$DIST/INSTALL.md"
 cp "$STIMPAK_DIR/LICENSE.md" "$DIST/LICENSE.md"
 cp "$STIMPAK_DIR/engine/files/fallout2.cfg" "$DIST/EXAMPLE_fallout2.cfg"
-cp "$STIMPAK_DIR/data/text/english/game/stimpak.msg" "$DIST/translations/english/stimpak.msg"
+for language_dir in "$STIMPAK_DIR"/data/text/*/; do
+    language="$(basename "$language_dir")"
+    mkdir -p "$DIST/translations/$language"
+    cp "$language_dir/game/stimpak.msg" "$DIST/translations/$language/stimpak.msg"
+done
 
 cd "$DIST_ROOT"
 case "$PLATFORM" in
