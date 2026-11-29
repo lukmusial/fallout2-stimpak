@@ -179,7 +179,9 @@ in your game folder (`<language>` is the game's language folder, for example
 that are missing fall back to English. Keep the file in the encoding of the
 game's own texts in that language.
 
-Included: Polish (`data/text/polish/game/stimpak.msg`, Windows-1250; see
+Included: Polish, translated by Fallout Corner
+([@falloutcorner](https://x.com/falloutcorner) on X)
+(`data/text/polish/game/stimpak.msg`, Windows-1250; see
 [INSTALL.md](docs/INSTALL.md#polish)).
 
 ## Testing

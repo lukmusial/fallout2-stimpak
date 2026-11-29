@@ -2,8 +2,10 @@
 
 ## Unreleased
 
-* Polish translation (`translations/polish/stimpak.msg` in the packages; see
-  INSTALL.md for where it goes in the game folder).
+* Polish translation by Fallout Corner
+  ([@falloutcorner](https://x.com/falloutcorner) on X)
+  (`translations/polish/stimpak.msg` in the packages; see INSTALL.md for where
+  it goes in the game folder).
 * Perks: names too long for the list (as in translations) end in "..." instead
   of running into the rank and past the list's edge.
 

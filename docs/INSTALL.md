@@ -89,6 +89,9 @@ with Stimpak are ordinary saved games and keep working.
 
 ## Polish
 
+The Polish translation is by Fallout Corner
+([@falloutcorner](https://x.com/falloutcorner) on X).
+
 The Polish version of Fallout 2 (CD Projekt's, or the English game with the
 ang2pl fan patch) keeps its Polish texts in the `english` language folder. Copy
 `translations/polish/stimpak.msg` to `data/text/english/game/stimpak.msg` in your

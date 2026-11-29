@@ -1,4 +1,5 @@
 # Stimpak savegame editor
+# Polish translation: Fallout Corner (@falloutcorner on X)
 
 {100}{}{STIMPAK}
 {101}{}{POSTAÆ}
