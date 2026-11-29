@@ -52,7 +52,7 @@
 {181}{}{-}
 {182}{}{ZNANE}
 {183}{}{ODWIEDZONE}
-{184}{}{Wciœniêcie litery przewija listê.\n+/- : nieznane, znane (na mapie œwiata), odwiedzone.\nPODRÓ¯: dru¿yna przemieszcza siê do wejœcia do tego miasta; zapisany stan gry rozpoczyna siê w tym miejscu. Znak "> " wskazuje aktualnie wybrane miasto.}
+{184}{}{Wciœniêcie litery przewija listê.\n+/- : nieznane, znane (na mapie œwiata), odwiedzone.\nPODRÓ¯: dru¿yna przemieszcza siê do wejœcia do tego miasta; zapisany stan gry rozpoczyna siê w tym miejscu. Znak > wskazuje aktualnie wybrane miasto.}
 {185}{}{PODRÓ¯}
 {186}{}{Przenieœæ dru¿ynê do tego miasta?}
 {187}{}{Dru¿yna nie mog³a tam dotrzeæ.}
