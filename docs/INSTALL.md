@@ -89,9 +89,10 @@ with Stimpak are ordinary saved games and keep working.
 
 ## Polish
 
-For the Polish version of Fallout 2, copy `translations/polish/stimpak.msg` to
-`data/text/polish/game/stimpak.msg` in your game folder (make the folders if they
-are missing). Stimpak then shows its screens in Polish when the game's language
-is `polish` (`language=polish` in the `[system]` section of `fallout2.cfg`, as
-the Polish version sets it). The file is in Windows-1250, like the game's own
-Polish texts.
+The Polish version of Fallout 2 (CD Projekt's, or the English game with the
+ang2pl fan patch) keeps its Polish texts in the `english` language folder. Copy
+`translations/polish/stimpak.msg` to `data/text/english/game/stimpak.msg` in your
+game folder (make the folders if they are missing). If your `fallout2.cfg` says
+`language=polish`, use `data/text/polish/game/stimpak.msg` instead. The file is in
+Windows-1250, like the game's own Polish texts, and its letters show with the
+Polish version's fonts.
