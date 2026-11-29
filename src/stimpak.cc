@@ -389,19 +389,6 @@ namespace {
     constexpr int kCardX = 280;
     constexpr int kCardWidth = 265;
 
-    // Shortens `text` with "..." to fit `width` pixels in the current font.
-    std::string fitText(const std::string& text, int width)
-    {
-        if (fontGetStringWidth(text.c_str()) <= width) {
-            return text;
-        }
-        std::string shortened = text;
-        while (!shortened.empty() && fontGetStringWidth((shortened + "...").c_str()) > width) {
-            shortened.pop_back();
-        }
-        return shortened + "...";
-    }
-
     // Returns true when anything was changed.
     bool runListScreen(const ListScreen& screen)
     {
@@ -527,7 +514,7 @@ namespace {
             for (int row = top; row < std::min(static_cast<int>(rows.size()), top + kListVisibleRows); row++) {
                 Color color = rows[row].header ? COLOR_DARK_YELLOW : (row == selected ? COLOR_LIGHT_YELLOW : COLOR_GREEN);
                 int valueWidth = rows[row].value.empty() ? 0 : fontGetStringWidth(rows[row].value.c_str()) + 6;
-                std::string name = fitText(rows[row].name, kListRowsWidth - valueWidth);
+                std::string name = stimpakFitText(rows[row].name, kListRowsWidth - valueWidth);
                 fontDrawText(buffer + kListWidth * y + kListX, name.c_str(), kListRowsWidth, kListWidth, color);
                 if (!rows[row].value.empty()) {
                     int width = fontGetStringWidth(rows[row].value.c_str());
@@ -1013,6 +1000,18 @@ void stimpakNotifyButtonArt(int button, const FrmImage* normal, const FrmImage* 
     if (gStimpakRenderHooks.buttonArt != nullptr) {
         gStimpakRenderHooks.buttonArt(button, normal, pressed);
     }
+}
+
+std::string stimpakFitText(const std::string& text, int width)
+{
+    if (fontGetStringWidth(text.c_str()) <= width) {
+        return text;
+    }
+    std::string shortened = text;
+    while (!shortened.empty() && fontGetStringWidth((shortened + "...").c_str()) > width) {
+        shortened.pop_back();
+    }
+    return shortened + "...";
 }
 
 const char* stimpakGetMessage(int messageId, const char* fallback)

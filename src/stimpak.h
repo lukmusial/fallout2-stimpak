@@ -1,6 +1,8 @@
 #ifndef FALLOUT_STIMPAK_H_
 #define FALLOUT_STIMPAK_H_
 
+#include <string>
+
 namespace fallout {
 
 class FrmImage;
@@ -62,6 +64,9 @@ enum StimpakMessage : int {
 // Returns the text of a message: from `text/<language>/game/stimpak.msg` when the
 // game data has one (translations), else the built-in English text, else `fallback`.
 const char* stimpakGetMessage(int messageId, const char* fallback);
+
+// Shortens `text` with "..." to fit `width` pixels in the current font.
+std::string stimpakFitText(const std::string& text, int width);
 
 // Drawing hooks, for graphics mods that draw their own version of the images
 // Stimpak puts on screen (for example high-resolution art). Every member is
